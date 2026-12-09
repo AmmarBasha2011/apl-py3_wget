@@ -1,20 +1,20 @@
 {
-  "name": "py3_wget",
-  "package": "py3_wget",
-  "version": "1.0.0",
-  "title": "مكتبة py3_wget — مكتبة py3_wget للغة APL للغة APL",
-  "description": "مكتبة py3_wget للغة APL. كلمات عربية للغة APL تلف حزمة py3_wget.",
-  "entry": "py3_wget_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "py3_wget"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "py3_wget"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-py3_wget"
+ "name": "py3_wget",
+ "package": "py3_wget",
+ "version": "1.0.0",
+ "title": "مكتبة py3_wget للغة APL",
+ "description": "مكتبة py3_wget للغة APL. كلمات عربية للغة APL تلف حزمة py3_wget.",
+ "entry": "py3_wget_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "py3_wget"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "py3_wget"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-py3_wget"
 }
