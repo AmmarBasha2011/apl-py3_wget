@@ -3,7 +3,7 @@
  "package": "py3_wget",
  "version": "1.0.0",
  "title": "مكتبة py3_wget للغة APL",
- "description": "مكتبة py3_wget للغة APL. كلمات عربية للغة APL تلف حزمة py3_wget.",
+ "description": "تنزيل الملفات مع شريط تقدّم بأسماء عربية: التحقق والاستئناف والمهلة.",
  "entry": "py3_wget_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
