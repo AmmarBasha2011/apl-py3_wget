@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة py3_wget للغة APL
 
 مكتبة py3_wget للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `py3_wget`.
